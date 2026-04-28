@@ -1,0 +1,6 @@
+image.png
+*.vsix
+.git/**
+.vscode/**
+.tmp-icon-source/**
+PUBLISHING.md
